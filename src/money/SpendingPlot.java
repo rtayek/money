@@ -1163,10 +1163,10 @@ public final class SpendingPlot {
 			JTable table=new JTable(model);
 			table.setAutoCreateRowSorter(true);
 			table.setCellSelectionEnabled(true);
-			table.setFont(new Font(Font.SANS_SERIF,Font.PLAIN,14));
-			table.setRowHeight(24);
+			table.setFont(new Font(Font.SANS_SERIF,Font.PLAIN,17));
+			table.setRowHeight(28);
 			table.setToolTipText("Select cells and press Ctrl+C to copy");
-			table.getTableHeader().setFont(new Font(Font.SANS_SERIF,Font.BOLD,14));
+			table.getTableHeader().setFont(new Font(Font.SANS_SERIF,Font.BOLD,17));
 			table.getTableHeader().setReorderingAllowed(false);
 			table.getColumnModel().getColumn(0).setCellRenderer(new DefaultTableCellRenderer() {
 				@Override protected void setValue(Object value) {
@@ -1189,7 +1189,7 @@ public final class SpendingPlot {
 			scroll.setPreferredSize(new Dimension(900,Math.min(600,Math.max(170,table.getRowHeight()*(hits.size()+2)))));
 			JTextField summary=new JTextField(header);
 			summary.setEditable(false);
-			summary.setFont(new Font(Font.SANS_SERIF,Font.PLAIN,14));
+			summary.setFont(new Font(Font.SANS_SERIF,Font.PLAIN,17));
 			JPanel content=new JPanel(new BorderLayout(0,6));
 			content.add(summary,BorderLayout.NORTH);
 			content.add(scroll,BorderLayout.CENTER);
