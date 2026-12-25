@@ -278,7 +278,7 @@ public final class SpendingPlot {
 		months.addAll(spendingByMonth.keySet());
 		for(YearMonth month:months) {
 			double difference=incomeByMonth.getOrDefault(month,0.0)-spendingByMonth.getOrDefault(month,0.0);
-			out.add(new Transaction(month.atDay(1),"Difference","Income minus spending","",difference));
+			out.add(new Transaction(month.atDay(1),"Surplus / shortfall","Income minus spending","",difference));
 		}
 		return out;
 	}
@@ -731,7 +731,7 @@ public final class SpendingPlot {
 		tabs.addTab("By Category",new JScrollPane(new BarChartPanel(totals)));
 		tabs.addTab("Over Time",track("Over Time",new TimeSeriesPanel(transactions,totals),removed,linePanels));
 		tabs.addTab("Income & Spending",track("Income & Spending",new TimeSeriesPanel(cashFlow,
-				List.of(new CategoryTotal("Income",0),new CategoryTotal("Spending",0),new CategoryTotal("Difference",0)),false,
+				List.of(new CategoryTotal("Income",0),new CategoryTotal("Spending",0),new CategoryTotal("Surplus / shortfall",0)),false,
 				SpendingPlot::cashFlowMonth,true),removed,linePanels));
 		List<CategoryDeviation> deviations=categoryMonthlyDeviations(transactions);
 		// Two deviation panes: after dropping excluded prefixes and categories
