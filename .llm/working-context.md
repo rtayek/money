@@ -103,9 +103,6 @@ live in `doc/patterns.md` -- read it for any task touching `SpendingPlot`,
   2026-09-28 -- no longer materialized here at all. This supersedes the
   earlier "materialized from symlinks into real files" decision, and
   retires the ASCII-vs-em-dash disagreement between them as moot.
-- `UncategorizedCheckReport.java` remains available as a focused report. Its
-  default output was corrected on 2026-10-02 to
-  `reports/uncategorized-checks.csv`, matching the active report location.
 - Category policy changed 2026-10-12: reserve `Utilities:Internet & Cable`
   for actual internet-provider service. This supersedes the 2026-09-16
   decision that assigned AI/software subscriptions there. Replacement
